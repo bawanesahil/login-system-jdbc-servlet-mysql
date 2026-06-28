@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 350px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .btn {
+      width: 100%;
+      padding: 10px;
+      background: #007BFF;
+      border: none;
+      border-radius: 4px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: #0056b3;
+    }
+    .link {
+      text-align: center;
+      margin-top: 15px;
+    }
+    .link a {
+      color: #007BFF;
+      text-decoration: none;
+    }
+    .link a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+  <h2>Login</h2>
+  <form action="login" method="post">
+    <label for="username">Username</label>
+    <input type="text" id="username" name="uname" required>
+
+    <label for="password">Password</label>
+    <input type="password" id="password" name="pass" required>
+
+    <input type="submit" value="Login" class="btn">
+  </form>
+
+  <!-- Forgot password option -->
+  <div class="link">
+    <p><a href="forgot-password.html">Forgot Password?</a></p>
+  </div>
+
+  <!-- Register option -->
+  <div class="link">
+    <p>Don't have an account? <a href="register.html">Register here</a></p>
+  </div>
+  
+  <!-- Delete account option -->
+<div class="link">
+  <p>Want to delete your account? <a href="delete-account.html">Delete here</a></p>
+</div>
+  <!-- Delete about option -->
+<div class="link">
+  <p><a href="about.html">About</a></p>
+</div>
+  
+</div>
+</body>
+</html>
